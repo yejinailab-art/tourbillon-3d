@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>투르비용 3D</title>
+<meta name="description" content="톱니 하나까지 계산해 움직이는 투르비용 시계. 돌려 보고, 느리게 보고, 분해해 보세요.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="view" aria-label="투르비용 시계 3D 모형. 끌어서 돌리고, 부품을 누르면 설명이 나옵니다."></canvas>
+<p id="note">3D 화면을 준비하고 있어요</p>
+<header>
+  <h1>투르비용 3D</h1>
+  <p>심장을 통째로 돌리는 시계. 끌어서 돌려 보고, 부품을 눌러 보세요.</p>
+</header>
+<section id="card" aria-live="polite" hidden>
+  <h2 id="card-name"></h2>
+  <p id="card-text"></p>
+  <p id="card-figure"></p>
+</section>
+<nav aria-label="부품"><div id="parts"></div></nav>
+<div id="panel">
+  <label class="wide" for="apart"><span>조립</span><input id="apart" type="range" min="0" max="100" value="0" aria-label="분해 정도"><span>분해</span></label>
+  <div class="row" id="speed" role="group" aria-label="속도"></div>
+  <div class="row" id="views" role="group" aria-label="보기"></div>
+  <div class="row" id="time" role="group" aria-label="시각"></div>
+  <div class="row"><button type="button" id="sound" aria-pressed="false">똑딱 소리</button></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

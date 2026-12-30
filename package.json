@@ -1,0 +1,23 @@
+{
+  "name": "tourbillon-3d",
+  "version": "1.0.0",
+  "description": "A tourbillon watch movement in the browser, driven by its own gear maths (three.js, no build step)",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "yejinailab",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test test/*.test.mjs",
+    "vendor": "node tools/vendor.mjs",
+    "clip": "node tools/capture.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "gl": "10.0.0-rc.4",
+    "jsdom": "31.3.0",
+    "pretendard": "1.3.9",
+    "three": "0.188.0"
+  }
+}
